@@ -1,16 +1,16 @@
-## Hi there 👋
+# Palle Mannepu Reddy
 
-<!--
-**mannepuReddy889/mannepuReddy889** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Pharm graduate from Vijayawada, India, learning AI and cloud technologies.
 
-Here are some ideas to get you started:
+## Current project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am building and testing a personal AI project using Amazon Bedrock. I use Claude for coding assistance, writing, research, and evaluating model responses for my own learning and internal use.
+
+I do not provide the model directly to external customers at this stage. I follow Anthropic's Acceptable Use Policy and do not use AI models for harmful, deceptive, or unlawful activity.
+
+## Interests
+
+- Artificial intelligence and large language models
+- Cloud platforms and model APIs
+- Pharmaceutical quality and healthcare technology
+- Learning through small, practical projects
